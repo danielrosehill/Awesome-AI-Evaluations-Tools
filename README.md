@@ -116,6 +116,7 @@ A flat CSV of every entry below — with categorization, stars, last-commit date
 
 | Project | Description | Stars | Updated |
 |---|---|---|---|
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Maintainer-published benchmark and replay gallery for structured AI whiteboard explanations; no independent classroom outcome claims. | ![](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor?style=social) | ![](https://img.shields.io/github/last-commit/molly554/whiteboard-ai-tutor) |
 | [Bloom](https://github.com/safety-research/bloom) | Evaluate any behavior immediately. | ![](https://img.shields.io/github/stars/safety-research/bloom?style=social) | ![](https://img.shields.io/github/last-commit/safety-research/bloom) |
 | [Dangerous Capability Evaluations](https://github.com/google-deepmind/dangerous-capability-evaluations) | Google DeepMind's evaluation suite for dangerous model capabilities. | ![](https://img.shields.io/github/stars/google-deepmind/dangerous-capability-evaluations?style=social) | ![](https://img.shields.io/github/last-commit/google-deepmind/dangerous-capability-evaluations) |
 | [RewardBench](https://github.com/allenai/reward-bench) | The first evaluation tool for reward models. | ![](https://img.shields.io/github/stars/allenai/reward-bench?style=social) | ![](https://img.shields.io/github/last-commit/allenai/reward-bench) |
