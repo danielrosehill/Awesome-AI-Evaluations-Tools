@@ -148,6 +148,7 @@ A flat CSV of every entry below — with categorization, stars, last-commit date
 | [ResearchHarness](https://github.com/black-yt/ResearchHarness) | Lightweight harness for tool-using LLM agents with fair benchmark evaluation and personal assistant workflows. | ![](https://img.shields.io/github/stars/black-yt/ResearchHarness?style=social) | ![](https://img.shields.io/github/last-commit/black-yt/ResearchHarness) |
 | [iris-eval mcp-server](https://github.com/iris-eval/mcp-server) | Agent eval standard for MCP — score output quality, catch safety failures, enforce cost budgets. | ![](https://img.shields.io/github/stars/iris-eval/mcp-server?style=social) | ![](https://img.shields.io/github/last-commit/iris-eval/mcp-server) |
 | [AIOpsLab](https://github.com/microsoft/AIOpsLab) | Microsoft holistic framework for designing, developing, and evaluating autonomous AIOps agents. | ![](https://img.shields.io/github/stars/microsoft/AIOpsLab?style=social) | ![](https://img.shields.io/github/last-commit/microsoft/AIOpsLab) |
+| [Measure Before You Train](https://github.com/federicolucca/measure-before-you-train) | One-week protocol and CLI to evaluate a decision-making agent on your own labelled data against no-input baselines. | ![](https://img.shields.io/github/stars/federicolucca/measure-before-you-train?style=social) | ![](https://img.shields.io/github/last-commit/federicolucca/measure-before-you-train) |
 
 ## Browser & Web Agent Evals
 
