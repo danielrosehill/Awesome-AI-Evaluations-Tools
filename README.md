@@ -195,6 +195,7 @@ A flat CSV of every entry below — with categorization, stars, last-commit date
 | [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Open-source framework for RAG evaluation and optimization with AutoML-style automation. | ![](https://img.shields.io/github/stars/Marker-Inc-Korea/AutoRAG?style=social) | ![](https://img.shields.io/github/last-commit/Marker-Inc-Korea/AutoRAG) |
 | [RAG Experiment Accelerator](https://github.com/microsoft/rag-experiment-accelerator) | Microsoft framework for running experiments and evaluations on RAG pipelines. | ![](https://img.shields.io/github/stars/microsoft/rag-experiment-accelerator?style=social) | ![](https://img.shields.io/github/last-commit/microsoft/rag-experiment-accelerator) |
 | [RAG-grounding-eval](https://github.com/hriday1/RAG-grounding-eval) | Evaluation harness for measuring grounding quality in RAG systems. | ![](https://img.shields.io/github/stars/hriday1/RAG-grounding-eval?style=social) | ![](https://img.shields.io/github/last-commit/hriday1/RAG-grounding-eval) |
+| [Memora Checks](https://github.com/danielfullsite/memora-checks) | Local SDK and CLI for comparing labeled RAG retrieval results across versions and detecting regressions. | ![](https://img.shields.io/github/stars/danielfullsite/memora-checks?style=social) | ![](https://img.shields.io/github/last-commit/danielfullsite/memora-checks) |
 
 ## Grounding & Hallucination
 
